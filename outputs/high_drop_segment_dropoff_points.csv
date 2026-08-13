@@ -1,0 +1,13 @@
+segment,furthest_stage,sessions,pct_of_segment
+guest_checkout_high_value,product_view,4034,66.7
+guest_checkout_high_value,add_to_cart,1431,23.7
+guest_checkout_high_value,checkout_start,523,8.6
+guest_checkout_high_value,payment_info,62,1.0
+international_cod,product_view,3565,68.8
+international_cod,add_to_cart,1197,23.1
+international_cod,checkout_start,333,6.4
+international_cod,payment_info,86,1.7
+new_mobile_paid,product_view,5984,71.4
+new_mobile_paid,add_to_cart,1867,22.3
+new_mobile_paid,checkout_start,428,5.1
+new_mobile_paid,payment_info,106,1.3

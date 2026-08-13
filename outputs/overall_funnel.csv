@@ -1,0 +1,6 @@
+stage,sessions_reached,pct_of_total,dropped_from_prev_stage,drop_pct_from_prev_stage
+product_view,52000,100.0,0,0.0
+add_to_cart,31649,60.9,20351,39.1
+checkout_start,18938,36.4,12711,40.2
+payment_info,11989,23.1,6949,36.7
+purchase,9678,18.6,2311,19.3

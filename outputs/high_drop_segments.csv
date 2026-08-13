@@ -1,0 +1,4 @@
+segment,total_sessions,conversion_pct,leaked_revenue,pct_of_total_leakage
+international_cod,5196.0,0.29,4432163.58,12.3
+new_mobile_paid,8418.0,0.39,7202983.54,20.0
+guest_checkout_high_value,6083.0,0.54,5163375.5,14.3

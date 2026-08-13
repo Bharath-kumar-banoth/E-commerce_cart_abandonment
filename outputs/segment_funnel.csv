@@ -1,0 +1,7 @@
+segment,total_sessions,purchases,conversion_pct,total_cart_value,captured_revenue,leaked_revenue,pct_revenue_leaked,is_high_drop_segment,overall_conversion_pct
+international_cod,5196.0,15.0,0.29,4444439.69,12276.11,4432163.58,99.7,True,18.61
+new_mobile_paid,8418.0,33.0,0.39,7229781.54,26798.0,7202983.54,99.6,True,18.61
+guest_checkout_high_value,6083.0,33.0,0.54,5198294.14,34918.64,5163375.5,99.3,True,18.61
+standard,12577.0,1289.0,10.25,10597756.79,1068076.53,9529680.26,89.9,True,18.61
+returning_desktop,10433.0,3551.0,34.04,8779843.01,2980026.93,5799816.08,66.1,False,18.61
+loyalty_member,9293.0,4757.0,51.19,7979404.68,4045952.99,3933451.69,49.3,False,18.61
